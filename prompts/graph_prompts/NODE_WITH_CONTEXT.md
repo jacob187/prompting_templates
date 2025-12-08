@@ -63,8 +63,12 @@ You must return/update state with:
 { "query": "Example?" }
 ```
 **Your output:**
-```bash
-- cd ~/up/file/system
+```json
+{
+  "your_output_field": "This is an example output.",
+  "status": "success",
+  "reasoning": "Processing of the example query was successful."
+}
 ```
 
 ### Edge Case:
